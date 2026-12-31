@@ -1,2 +1,0 @@
-# catatduit
-pencatat uang pribadi
